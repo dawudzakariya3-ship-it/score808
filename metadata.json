@@ -1,0 +1,6 @@
+{
+  "name": "Live Sports Dashboard",
+  "description": "A clean, modern, and responsive live sports score aggregator and match tracking dashboard with simulated real-time updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
